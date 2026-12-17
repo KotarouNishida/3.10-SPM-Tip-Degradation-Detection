@@ -73,4 +73,11 @@ Run the detector training before extending the data, because `train.py` reads ev
 
 ## Credits
 
-The simulator, the scoring code and the functions for levelling, erosion and the non-decreasing fit come from the organizers' Challenge 3.10 package. We used Claude Code to write and test this code.
+**Code.** The simulator, the scoring code and the functions for levelling, erosion and the non-decreasing fit come from the organizers' Challenge 3.10 package. We also use NumPy, SciPy and Pillow. We used Claude Code to write and test this code.
+
+**Data.** The training, validation and blind-test scans come from the organizers' Challenge 3.10 package. Some of them are built from experimental AFM images in [Heath-AFM-Lab/afMLevel-data](https://huggingface.co/datasets/Heath-AFM-Lab/afMLevel-data) (doi:10.57967/hf/11026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), which the organizers cropped and resampled, and to which they added simulated tip damage. The original images are from the Pyne Lab, University of Sheffield:
+
+- Pyne, A.L.B. et al. *Nat. Commun.* 12, 1053 (2021). https://doi.org/10.1038/s41467-021-21243-y (data: https://doi.org/10.6084/m9.figshare.13116890)
+- Diggines, B. et al. *Phys. Chem. Chem. Phys.* 26, 25798-25807 (2024). https://doi.org/10.1039/D4CP01795A (data: https://doi.org/10.15131/shef.data.26869993)
+
+**Models.** No pretrained models were used. All networks were trained from scratch on scans we simulated.
